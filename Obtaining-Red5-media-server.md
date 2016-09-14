@@ -1,6 +1,4 @@
-Red5 open source can be downloaded from its <a href="https://github.com/Red5/red5-server">github page</a>. Information pertaining to setup / installation is also provided on <a href="https://github.com/Red5/red5-server/">the same page.</a>.
-
-Red5 pro can be downloaded from its <a href="https://www.red5pro.com/docs/">official website</a>. Information pertaining to Red5pro setup / installation is also provided on <a href="https://www.red5pro.com/docs/">Red5pro official website</a>.
+This lesson deals with acquiring the red5 open source media server. If you are interested in Red5Pro, it can be downloaded from its <a href="https://www.red5pro.com/docs/">official website</a>. Information pertaining to Red5pro setup / installation is also provided on <a href="https://www.red5pro.com/docs/">Red5pro official website</a>.
 
 <!--more-->
 <ul>
