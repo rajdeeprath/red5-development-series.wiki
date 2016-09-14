@@ -75,13 +75,11 @@ Once your bootstrap is complete and the server is running fine, you can verify t
 
 <a href="http://flashvisions.com/wp-content/uploads/2016/09/bootstrap.png"><img class="wp-image-2644 size-large" src="http://flashvisions.com/wp-content/uploads/2016/09/bootstrap-1024x559.png" alt="bootstrap" width="560" height="306" /></a> 
 
-RED5 BOOTSTRAP
-
-&nbsp;
+</br>
 
 <a href="http://flashvisions.com/wp-content/uploads/2016/09/red5-homepage.png"><img class="wp-image-2645 size-large" src="http://flashvisions.com/wp-content/uploads/2016/09/red5-homepage-1024x506.png" alt="red5-homepage" width="560" height="277" /></a> 
 
-Red5 Home Page
+</br>
 
 &nbsp;</li>
  	<li>Up till this point, we can be sure that the Red5 HTTP servlet is working. Now we must verify that the RTMP port is open and the RTMP service is working fine.It is more important for the RTMP service  to be working than the HTTP service otherwise RTMP client applications cannot connect to the media server. To verify RTMP service do the following.
