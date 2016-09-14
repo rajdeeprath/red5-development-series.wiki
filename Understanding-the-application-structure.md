@@ -31,7 +31,7 @@ We will see all these files in details and changes that can be edited into them,
 
 ---
 
-##### red5-web.properties
+#### red5-web.properties
 
 ```
 webapp.contextPath=/live
@@ -43,7 +43,7 @@ webapp.virtualHosts=*
 
 Defined application contextPath of this application scope (Also used for connecting to this application) and a series of comma separated virtualHosts configuration which is * by default.
 
-##### red5-web.xml
+#### red5-web.xml
 
 ```
 <?xml version="1.0" encoding="UTF-8" ?>
@@ -79,7 +79,7 @@ http://www.springframework.org/schema/lang http://www.springframework.org/schema
 The main application configuration file which wires the application to the red5 core. Any custom classes / Java beans would need to be registered here. The web.handler property refers to the main application adapter (entry point) of this application. By default, you can refer to red5's ApplicationAdapter implementation. However, when developing your own application, it should refer to your own ApplicationAdapter class implementation. You can also substitute values from red5-web.properties placeholders in here.
 
 
-##### web.xml
+#### web.xml
 
 ```
 <?xml version="1.0" encoding="ISO-8859-1"?>
