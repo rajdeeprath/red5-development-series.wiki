@@ -1,5 +1,3 @@
-&nbsp;
-
 Following the previous lessons, If you have created and tested your red5 application well enough you are probably ready to deploy your project to a red5 server and run it from there.
 
 Just to be clear i wont be talking about various hosting options, cloud services etc. This lesson is just about deploying your completed red5 application on a red5 server and running it. For simplicity we wil be considering the application project "<strong>myapp</strong>" that we have been discussing all along in each lesson.
