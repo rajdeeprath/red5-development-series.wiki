@@ -73,11 +73,15 @@ Installing  and running red5 as a service is preferred when you plan to deploy y
 <h3><span style="font-weight: 400;">TEST INSTALLATION :</span></h3>
 Once your bootstrap is complete and the server is running fine, you can verify the same by navigating to <strong>http://localhost:5080</strong> on the same system. If you went well you should be able to see the server home page.
 
-[caption id="attachment_2644" align="alignnone" width="560"]<a href="http://flashvisions.com/wp-content/uploads/2016/09/bootstrap.png"><img class="wp-image-2644 size-large" src="http://flashvisions.com/wp-content/uploads/2016/09/bootstrap-1024x559.png" alt="bootstrap" width="560" height="306" /></a> RED5 BOOTSTRAP[/caption]
+<a href="http://flashvisions.com/wp-content/uploads/2016/09/bootstrap.png"><img class="wp-image-2644 size-large" src="http://flashvisions.com/wp-content/uploads/2016/09/bootstrap-1024x559.png" alt="bootstrap" width="560" height="306" /></a> 
+
+RED5 BOOTSTRAP
 
 &nbsp;
 
-[caption id="attachment_2645" align="alignnone" width="560"]<a href="http://flashvisions.com/wp-content/uploads/2016/09/red5-homepage.png"><img class="wp-image-2645 size-large" src="http://flashvisions.com/wp-content/uploads/2016/09/red5-homepage-1024x506.png" alt="red5-homepage" width="560" height="277" /></a> Red5 Home Page[/caption]
+<a href="http://flashvisions.com/wp-content/uploads/2016/09/red5-homepage.png"><img class="wp-image-2645 size-large" src="http://flashvisions.com/wp-content/uploads/2016/09/red5-homepage-1024x506.png" alt="red5-homepage" width="560" height="277" /></a> 
+
+Red5 Home Page
 
 &nbsp;</li>
  	<li>Up till this point, we can be sure that the Red5 HTTP servlet is working. Now we must verify that the RTMP port is open and the RTMP service is working fine.It is more important for the RTMP service  to be working than the HTTP service otherwise RTMP client applications cannot connect to the media server. To verify RTMP service do the following.
