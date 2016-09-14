@@ -35,10 +35,14 @@ While the open source version of red5 primarily uses RTMP protocol for capturing
 * Relaying stream from an IP camera to end users. (IP Camera restreaming, Drone Camera streaming etc)
 * Data communication in **IOT** projects. (Data collection, data push, data storage etc). Check out this Sample [Red5pro IOT project](https://github.com/rajdeeprath/iot-data-grabber-demo):
 
+<p></p>
 
 While these are some of the general uses, you can extend red5 to accomplish virtually any kind of task that requires real time stream or data capturing & relaying. Being written in java, it will easily accept and integrate with any kind of server-side side software.  
 
+<p></p>
+
 Being versatile in nature red5 can cater the needs of different types of people. For example, red5 open source is a perfect choice for any educational / nonprofit institution whereas Red5 pro can be used by a professional streaming business to deliver quality service to its customers.  
 
+<p></p>
 
 This section is still too short to cover everything that can be done with Red5 media server. Simply said the strength of Red5 media servers is such that, almost every system that you can imagine.. you can create with Red5 media server.  
