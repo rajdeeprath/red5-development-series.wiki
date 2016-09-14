@@ -7,7 +7,9 @@ To follow up with this section navigate to `{RED5HOME}/webapps/live/` directory 
 In the above picture above, you can see that the application has three folders - `persistence`, `streams`, `WEB-INF`.
 
 1. **persistence** : An automatic system generated folder.
+
 2. **streams** : Stores media files for streaming and recorded stream files. This is also system generated. When a live stream is recorded red5 automatically creates this folder. If you do not have this folder you can create it and place Red5 compatible files in for video-on-demand streaming as well. We will explore of about this folder in later lessons.For now, it is sufficient to know that this is used for media files storage.
+
 3. **WEB-INF** : Contains web application configuration files and necessary classes. This directory is not accessible to end user. If you wish to serve HTML / JSP files you can place it at the same level as WEB-INF, streams, and persistence.
 
 
