@@ -3,7 +3,8 @@ A common confusion that surrounds the product model of red5 is different between
 The open source offering can be modified and used for almost any kind of use on the web within its open source licensing scope. The professional version, on the other hand, is a closed source software. While the open source version has almost everything you need it deprives you of some cutting-edge need of the hour features. Given below is a feature comparison between the open source and the professional flavors of Red5.
 
 ## RED5 FLAVORS - FEATURE COMPARISION
-<br>
+
+
 |  FEATURES | RED5 OS | RED5 PRO |
 |---|---|---|
 | LIVE STREAMING  |  &#10004;  |  &#10004;  |
