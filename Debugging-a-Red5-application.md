@@ -76,7 +76,7 @@ Irrespective of which approach you choose, remote debugging can be applicable to
 
 <iframe src="https://www.youtube.com/embed/B3wR-6g7wUE?vq=hd72" width="560" height="315" frameborder="0" allowfullscreen="allowfullscreen"></iframe>
 
-[!SCREENCAST](http://i.imgur.com/B3wR-6g7wUE.png)](https://youtu.be/B3wR-6g7wUE?vq=hd72)
+[![Everything Is AWESOME](http://i.imgur.com/B3wR-6g7wUE.png)](https://youtu.be/B3wR-6g7wUE?vq=hd72)
 
 &nbsp;
 <h4>     MUST VIEW<span style="color: #ff0000;"><strong> EXTERNAL REFERENCES !!</strong></span>:</h4>
