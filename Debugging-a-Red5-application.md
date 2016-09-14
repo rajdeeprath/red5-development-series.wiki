@@ -1,6 +1,3 @@
-<h3><span style="text-decoration: underline;">HOW TO DEBUG RED5 APPLICATIONS</span></h3>
-&nbsp;
-
 By now you probably know how the different ways of creating  Red5 application. But what happens when you need to test your code, update it and again test it ? The actual real life development process includes a huge chunk of time spent on debugging your code. Red5 development is no different. If i may add, it is  more complex that your average java application , since ist a real-time media server application. But worry not, as in this section we will see how we can debug our code in a  red5 development process.
 
 <!--more-->
