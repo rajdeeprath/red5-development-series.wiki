@@ -1,6 +1,3 @@
-<h3><span style="text-decoration: underline;">USING THE RED5 ECLIPSE PLUGIN TO CREATE A RED5 APPLICATION</span></h3>
-&nbsp;
-
 The second way to create a red5 application is to use the red5-eclipse plugin. The plugin way is not recommended by a lot of high end developers but for starters it is a simple and elegant way to build your red5 application and debug it with control. that's not to say that you cant do complex apps using the plugin. I have worked on some complex code myself including database apps which had their foundation using this plugin.
 
 <!--more-->
