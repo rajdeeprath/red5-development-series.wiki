@@ -1,4 +1,4 @@
-<h3><span style="text-decoration: underline;">USING APPLICATION TEMPLATE FROM RED5 DISTRIBUTION</span></h3>
+<h3><span style="text-decoration: underline;">USING APPLICATION TEMPLATE</span></h3>
 &nbsp;
 
 The first and simple way to create a red5 application is to use a application template and building your code on top of it.
