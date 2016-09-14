@@ -1,5 +1,3 @@
-<h2>WHAT IS RED5 ?</h2>
-&nbsp;
 
 Red5 is a media streaming server similar to adobe flash media server, written in java programming language, which comes packaged in two flavours - an open source version and a professional version (Red5 Pro).
 
