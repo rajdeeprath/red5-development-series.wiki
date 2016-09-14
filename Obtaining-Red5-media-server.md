@@ -93,7 +93,7 @@ Once your bootstrap is complete and the server is running fine, you can verify t
 </ul>
 &nbsp;
 
-[caption id="attachment_2647" align="alignnone" width="560"]<a href="http://flashvisions.com/wp-content/uploads/2016/09/publisher.png"><img class="wp-image-2647 size-large" src="http://flashvisions.com/wp-content/uploads/2016/09/publisher-1024x518.png" alt="publisher" width="560" height="283" /></a> Red5 RTMP service test using publisher demo[/caption]
+<a href="http://flashvisions.com/wp-content/uploads/2016/09/publisher.png"><img class="wp-image-2647 size-large" src="http://flashvisions.com/wp-content/uploads/2016/09/publisher-1024x518.png" alt="publisher" width="560" height="283" /></a>
 
 <strong>EXPLANATION</strong> : Wondering what just happened ? No worries!. What we just did now was changing the RTMP service URL to point to a red5 application called "<strong>live</strong>". This application comes prepackaged with Red5 media server. In most cases, it is sufficient to just use this for streaming and data communication unless you have special needs and require you own custom application. To shutdown, the server execute the red5-shutdown.sh / red5-shutdown.bat file (from the same location as the red5-debug.x script)
 A RTMP URL generally has 3 parts to it.:
