@@ -1,6 +1,3 @@
-<h3><span style="text-decoration: underline;">INTRODUCTION TO CREATING AN APPLICATION</span></h3>
-&nbsp;
-
 So as i mentioned before, there are different ways to create a red5 application using eclipse and the downloaded red5 distribution. In this lesson, we shall cover all three ways, as each has its own advantage &amp; complexity. You may then select something that suits your development style and understanding out of the three ways.
 
 <!--more-->
