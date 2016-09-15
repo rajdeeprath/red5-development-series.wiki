@@ -5,7 +5,7 @@ The first thing to understand is that a Red5 application is very much like a tom
 
 ---
 
-### DIFFERENT WAYS TO CREATE RED5 WEB APPLICATIONBS
+### DIFFERENT WAYS TO CREATE RED5 WEB APPLICATIONS
 
 <br>
 
