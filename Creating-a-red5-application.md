@@ -2,6 +2,9 @@ So as i mentioned before, there are different ways to create a red5 application 
 
 The first thing to understand is that a Red5 application is very much like a tomcat JEE application. So if you have experience with that you are already a step ahead. Even if you are not this lesson will still help you create a red5 application from ground-up.
 
+
+---
+
 ### DIFFERENT WAYS TO CREATE RED5 WEB APPLICATIONBS
 
 <br>
