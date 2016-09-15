@@ -107,7 +107,7 @@ The biggest advantage of the plugin comes right here. You can easily run and deb
 
 <br>
 
-!{Configuring local server](http://flashvisions.com/wp-content/uploads/2016/09/new-local-server-setup.png)
+![Configuring local server](http://flashvisions.com/wp-content/uploads/2016/09/new-local-server-setup.png)
 
 * Click **Finish** to complete setup.
 
