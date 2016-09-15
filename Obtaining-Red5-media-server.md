@@ -1,6 +1,6 @@
 This lesson deals with acquiring the red5 open source media server. If you are interested in Red5Pro, it can be downloaded from its official website. Information pertaining to Red5pro setup / installation is also provided on [Red5pro official website](https://www.red5pro.com/docs/).
 
-### DOWNLOADING RED5 MEDIA SERVER :
+### 1. DOWNLOADING RED5 MEDIA SERVER :
 
 
 You can obtain red5 open source media server from its GitHub repository: [GITHUB PAGE](https://github.com/Red5/red5-server):. This page is actively developed and maintained by the red5 team and posts all references to get your RED5 up and running. * Always download the latest stable release from the GIT download page. * Once you have downloaded the release archive use a unzip utility such as 7zip / WinZip to unpack the archive on your system. * You should now be in a good position to install / run the Red5 media server on your system. 
@@ -23,7 +23,7 @@ For Linux: Any standard distribution can be used, although Ubuntu is recommended
 * Flash player must be installed for running client-side demos (OPTIONAL)
 
 
-### INSTALL & RUN RED5 MEDIA SERVER
+### 2. INSTALL & RUN RED5 MEDIA SERVER
 
 You generally have 2 ways of running Red5 media server. The first one is to just run the server from the extracted archive and the other one is to install it ass a service on the system and run it.
 
@@ -48,7 +48,7 @@ LINUX: Guide to installing red5 as a service on Linux platform is provided here:
 
 ---
 
-### TEST RED5 :
+### 3. TEST RED5 :
 
 Once your bootstrap is complete and the server is running fine, you can verify the same by navigating to `http://localhost:5080` on the same system. If you went well you should be able to see the server home page.
 
