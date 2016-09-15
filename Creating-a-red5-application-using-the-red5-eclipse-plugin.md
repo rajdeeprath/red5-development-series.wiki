@@ -13,7 +13,7 @@ You can select how you wish to use the plugin, whether you wish to let it do eve
 In this section i will explain how i use the plugin for both application generation, debugging and deployment. In the next section (For Serious developers), we will see how we can use the red5-eclipse plugin for debugging an application managed with maven.
 
 <br>
-
+---
 To create a red5 application using the red5 plugin, follow the steps below :
 
 ##### START PROJECT SETUP
