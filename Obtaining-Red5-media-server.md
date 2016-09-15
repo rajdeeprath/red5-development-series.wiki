@@ -22,6 +22,7 @@ For Linux: Any standard distribution can be used, although Ubuntu is recommended
 * PORTS:5080 (HTTP servlet), 1935 (RTMP service)
 * Flash player must be installed for running client-side demos (OPTIONAL)
 
+---
 
 ### 2. INSTALL & RUN RED5 MEDIA SERVER
 
