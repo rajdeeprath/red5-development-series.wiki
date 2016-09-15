@@ -1,33 +1,29 @@
-&nbsp;
-<h2 style="text-align: center;"><span style="text-decoration: underline; color: #ff0000;">CONTENT-INDEX</span></h2>
-&nbsp;
-<h4><a href="http://flashvisions.com/red5-development-series-what-is-red5/">WHAT IS RED5</a></h4>
-&nbsp;
-<h4><a href="http://flashvisions.com/red5-open-source-vs-red5pro-comparison-chart/">RED5 FLAVORS</a></h4>
-&nbsp;
-<h4><a href="http://flashvisions.com/red5-development-series-getting-started-obtaining-red5-media-server/">LESSON 1 - OBTAINING RED5 MEDIA SERVER</a></h4>
-&nbsp;
-<h4><a href="http://flashvisions.com/red5-development-series-preparing-development-environment/">LESSON 2 - GETTING READY FOR RED5 DEVELOPMENT</a></h4>
-&nbsp;
-<h4><a href="http://flashvisions.com/red5-development-series-understanding-the-application-structure/">LESSON 3 - UNDERSTANDING RED5 APPLICATION STRUCTURE</a></h4>
-&nbsp;
-<h4><a href="http://flashvisions.com/red5-development-series-creating-a-red5-application-introduction/">LESSON 4 - CREATING AN RED5 APPLICATION</a></h4>
-&nbsp;
-<ul>
- 	<li><a href="http://flashvisions.com/red5-development-series-creating-a-red5-application-using-a-application-template/"><strong>4A - CREATING AN APPLICATION USING AN EXISTING APPLICATION TEMPLATE</strong></a></li>
-</ul>
-<ul>
- 	<li><a href="http://flashvisions.com/red5-development-series-creating-a-red5-application-using-the-red5-eclipse-plugin/"><strong>4B - CREATING AN APPLICATION USING THE RED5-ECLIPSE PLUGIN</strong></a></li>
-</ul>
-<ul>
- 	<li><a href="http://flashvisions.com/red5-development-series-creating-a-red5-application-using-maven/"><strong>4C - CREATING AN APPLICATION USING MAVEN</strong></a></li>
-</ul>
-&nbsp;
-<h4><a href="http://flashvisions.com/red5-development-series-getting-started-obtaining-red5-media-server/">LESSON 5 - </a><a href="http://flashvisions.com/red5-development-series-debugging-a-red5-application/"><strong>DEBUGGING RED5 APPLICATIONS</strong></a></h4>
-&nbsp;
-<h4>LESSON 6 - DEPLOYING <strong>RED5 APPLICATIONS</strong></h4>
-&nbsp;
+## CONTENT-INDEX
 
-<hr />
+&nbsp;&nbsp;
 
-<h4 style="text-align: right;"><span style="color: #0000ff;">| INDEX | <a href="http://flashvisions.com/red5-development-series-what-is-red5/">NEXT</a></span></h4>
+---
+#### WHAT IS RED5
+<br>
+#### RED5 FLAVORS
+<br>
+#### LESSON 1 - OBTAINING RED5 MEDIA SERVER
+<br>
+#### LESSON 2 - GETTING READY FOR RED5 DEVELOPMENT
+<br>
+#### LESSON 3 - UNDERSTANDING RED5 APPLICATION STRUCTURE
+<br>
+#### LESSON 4 - CREATING AN RED5 APPLICATION
+<br>
+&nbsp;&nbsp;
+##### 4A - CREATING AN APPLICATION USING AN EXISTING APPLICATION TEMPLATE
+
+&nbsp;&nbsp;
+##### 4B - CREATING AN APPLICATION USING THE RED5-ECLIPSE PLUGIN
+
+&nbsp;&nbsp;
+##### 4C - CREATING AN APPLICATION USING MAVEN
+ <br>
+#### LESSON 5 - DEBUGGING RED5 APPLICATIONS
+<br>
+#### LESSON 6 - DEPLOYING RED5 APPLICATIONS
