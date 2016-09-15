@@ -45,7 +45,9 @@ On the production side, when you deploy a war package into the `{RED5HOME}/webap
 This means you do not need to restart the media server. This is also known as Hot deployment!!. The war deployment service can be configured in `{RED5HOME}/conf/red5.properties` file by editing the value for the property - `war.deploy.server.check.interval`. The value presented here is in milliseconds. Set it to something shorter like `15000` or so if you want your application to be deployed sooner. This value is basically the **periodic poll interval** of the war deployment service.
 
 ```
- ... war.deploy.server.check.interval=600000 ... 
+... 
+war.deploy.server.check.interval=600000 
+... 
 ```
 
 Save changes and close the file once done. And always remember to restart the server if you made configuration changes such as this.
