@@ -1,12 +1,12 @@
 This lesson deals with acquiring the red5 open source media server. If you are interested in Red5Pro, it can be downloaded from its official website. Information pertaining to Red5pro setup / installation is also provided on [Red5pro official website](https://www.red5pro.com/docs/).
 
-##### DOWNLOADING RED5 MEDIA SERVER :
+### DOWNLOADING RED5 MEDIA SERVER :
 
 
 You can obtain red5 open source media server from its GitHub repository: [GITHUB PAGE](https://github.com/Red5/red5-server):. This page is actively developed and maintained by the red5 team and posts all references to get your RED5 up and running. * Always download the latest stable release from the GIT download page. * Once you have downloaded the release archive use a unzip utility such as 7zip / WinZip to unpack the archive on your system. * You should now be in a good position to install / run the Red5 media server on your system. 
 
 
-##### RED5 SYSTEM REQUIREMENTS - (To be reviewed and revised)
+#### RED5 SYSTEM REQUIREMENTS - (To be reviewed and revised)
 
 * Intel® Pentium® dual core processor or faster
 * 64-bit operating systems: 4GB of RAM (8GB recommended)
@@ -16,18 +16,18 @@ You can obtain red5 open source media server from its GitHub repository: [GITHUB
 For Linux: Any standard distribution can be used, although Ubuntu is recommended.
 
 
-### RED5 ESSENTIAL CHECKLIST
+#### RED5 ESSENTIAL CHECKLIST
 
 * Java 1.7 or greater must be installed on your system and JAVA_HOME must be set.
 * PORTS:5080 (HTTP servlet), 1935 (RTMP service)
 * Flash player must be installed for running client-side demos (OPTIONAL)
 
 
-* INSTALL & RUN RED5 MEDIA SERVER
+### INSTALL & RUN RED5 MEDIA SERVER
 
 You generally have 2 ways of running Red5 media server. The first one is to just run the server from the extracted archive and the other one is to install it ass a service on the system and run it.
 
-###### RUNNING RED5 FROM UNPACKED ARCHIVE :
+##### RUNNING RED5 FROM UNPACKED ARCHIVE :
 
 * Unpack the downloaded red5 archive package to an accessible (having sufficient permissions) location on your system hard drive.
 
@@ -38,7 +38,7 @@ You generally have 2 ways of running Red5 media server. The first one is to just
 * If all requirements are met, you should be able to see the server booting up with detailed logging in the console.NOTE: It is good to use red5-debug.x vs red5.x when trying out red5 for the first time or when developing an application. In debug mode Red5 will provide more detailed logging output to help capture errors. This is how we should use the server when developing applications.
 
 
-###### INSTALLING RED5 AS A SERVICE :
+##### INSTALLING RED5 AS A SERVICE :
 
 Installing and running red5 as a service is preferred when you plan to deploy your application for production use.Once installed as a service, Red5 will start with the operating system and shut down with it.
 
@@ -48,7 +48,7 @@ LINUX: Guide to installing red5 as a service on Linux platform is provided here:
 
 ---
 
-#### TEST RED5 :
+### TEST RED5 :
 
 Once your bootstrap is complete and the server is running fine, you can verify the same by navigating to `http://localhost:5080` on the same system. If you went well you should be able to see the server home page.
 
