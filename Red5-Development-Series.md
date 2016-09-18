@@ -80,4 +80,8 @@
 
 <br>
 
+#### [TRICKS & SNIPPETS](#)
+
+<br>
+
 #### [DOCUMENTATION, LINKS AND RECOMENDED REFERENCES](#)
