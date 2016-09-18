@@ -76,6 +76,10 @@
 
 <br>
 
+#### LESSON 13- [RED5 & DATABASE CONNECTIVITY](#)
+
+<br>
+
 #### GLOSSARY - [RED5 TERMS & CONCEPTS TO KNOW ](#)
 
 <br>
