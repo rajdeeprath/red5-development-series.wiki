@@ -42,3 +42,7 @@
 <br>
 
 #### LESSON 6 - [DEPLOYING RED5 APPLICATIONS](Deploying-your-red5-application)
+
+<br>
+
+#### LESSON 6 - [THE APPPLICATION ADAPTER - RED5 APPLICATION ENTRYPOINT](#)
