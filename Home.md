@@ -88,7 +88,7 @@
 
 <br>
 
-#### GLOSSARY - [RED5 TERMS & CONCEPTS TO KNOW ](#)
+#### GLOSSARY - [RED5 TERMS & CONCEPTS TO KNOW ](Terms-Glossary)
 
 <br>
 
