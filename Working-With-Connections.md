@@ -85,3 +85,14 @@ Connections in Red5, are managed sessions with a special session id attached to 
 IConnection conn = Red5.getConnectionLocal();
 String connectionId = conn.getSessionId();
 ```
+
+
+#### Invoking a method on client
+Red5 can also trigger a method on the client side for RTMP clients with arbitrary parameters. This is typically used to control the client state from the server. To call a client side method from Red5 you can use the following snippet :
+
+```
+IConnection conn = Red5.getConnectionLocal();
+conn.invoke("someClientMethod", new Object[]{1,"hi",true});
+```
+
+There are other variations of the `invoke` method. I suggest you to explore them on your own to learn more about them.
