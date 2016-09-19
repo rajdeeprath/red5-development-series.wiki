@@ -74,3 +74,13 @@ public Set<IConnection> getAllConnections()
 }
 ```
 
+
+
+#### Identifying a Connection By Id
+
+Connections in Red5, are managed sessions with a special session id attached to them. Within a connected lifespan, the session ID does not change. You can use this to identify a connection / client. The following code snippet can be used to fetch the current connection's ID.
+
+```
+IConnection conn = Red5.getConnectionLocal();
+String connectionId = conn.getSessionId();
+```
