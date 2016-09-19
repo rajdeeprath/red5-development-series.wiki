@@ -68,6 +68,14 @@
 
 <br>
 
+#### LESSON x- [WORKING WITH CONNECTIONS](#)
+
+<br>
+
+#### LESSON X- [WORKING WITH STREAMS](#)
+
+<br>
+
 #### LESSON 12- [WORKING WITH FILESYSTEM](#)
 
 <br>
