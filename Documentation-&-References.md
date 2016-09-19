@@ -3,3 +3,7 @@
 
 #### OPEN SOURCE RED5 MEDIA SERVER WIKI
 [https://github.com/Red5/red5-server/wiki](https://github.com/Red5/red5-server/wiki)
+
+
+#### DOMINICK ACCATATTO- YOUTUBE CHANNEL
+[https://www.youtube.com/playlist?list=PL9B94807E1D0AF2DE](https://www.youtube.com/playlist?list=PL9B94807E1D0AF2DE)
