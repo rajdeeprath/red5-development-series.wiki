@@ -15,6 +15,7 @@ The open source offering can be modified and used for almost any kind of use on 
 | WEBRTC |  &#10006; |   &#10004; |
 | SECOND SCREEN	 |  &#10006; |  &#10004;  |
 | AUTOSCALING | &#10006;  |  &#10004;  |
+| CLUSTERING | &#10006;  |  &#10004;  |
 | MOBILE SDK |  &#10006; |  &#10004;  |
 | EXTENDED DOCUMENTATION |  &#10006;  |  &#10004;  |
 | CUSTOMER SUPPORT | Community  |  &#10004;  |
