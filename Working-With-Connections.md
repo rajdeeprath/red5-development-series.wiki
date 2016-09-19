@@ -4,7 +4,7 @@ We shall initially go about handling the `IConnection` type connections and then
 
  
 
-### IConnection :
+### About IConnection :
 
 In Red5 generally, all connections coming from a RTMP client such as flash / java are of type `IConnection`. In Red5pro this would extend to RTSP connections as well. The connection handlers in Application main class (as we saw earlier) pass in the `IConnection` object associated with that connection.
 
