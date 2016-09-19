@@ -51,7 +51,7 @@ return super.appConnect(arg0, arg1);
 ```
 
 
-#### Storing data about the connection
+#### Storing data on the connection
 
 You can store simple / complex data on the IConnection object itself, since it is capable of storing attributes on itself. To store a simple information such as a username on a client connection, you can do the following. 
 ```
@@ -59,6 +59,18 @@ You can store simple / complex data on the IConnection object itself, since it i
 public boolean appConnect(IConnection conn, Object[] arg1) {
 conn.setAttribute("username", "rajdeep");
 return super.appConnect(arg0, arg1);
+}
+```
+
+
+#### Getting a  list of all connections
+
+As explained earlier all resources are encapsulated within a 'SCOPE'. The application itself is the top level scope. you can get a list of any resource type you want from the application scope. To get a list of connections in your application try, the following function:
+
+```
+public Set<IConnection> getAllConnections()
+{
+	return this.getScope().getClientConnections();
 }
 ```
 
