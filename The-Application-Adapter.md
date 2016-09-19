@@ -83,3 +83,6 @@ OR
 OR
 
 Self-generate documentation using maven : [https://maven.apache.org/plugins/maven-javadoc-plugin/](https://maven.apache.org/plugins/maven-javadoc-plugin/) from the red5-server project: [https://github.com/Red5/red5-server](https://github.com/Red5/red5-server)
+
+
+We shall take a look at methods and handlers of the Application class as we progress through this series.
