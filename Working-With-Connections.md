@@ -18,7 +18,7 @@ Let us see as few short snippet based examples on how we can interact with the `
 
 ***
 
-#### ACCESSING THE CURRENT CONNECTION
+#### Accessing the current connection
 
 While each handler does provide the `IConnection` object associated with the connection that causes it to be triggered (such as appConnect or appDisconnect handlers), sometimes you just need to access the current client connection. "CurrentConnection" in this context means, **the connection which causes the code to be triggered.**
 
