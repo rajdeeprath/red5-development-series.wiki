@@ -2,6 +2,10 @@ Now that we are all set up with the basics and know about the basic components o
 
 You will also remember that this class is registered and referenced in the red5-web.xml file as a web.handler bean. This could be any custom class of yours as long as it extends MultiThreadedApplicationAdapter.
 
+```
+<bean id="web.handler" class="org.red5.core.Application" />
+```
+
 ---
 
 This class handles all of your application resource requests, such as Connections, SharedObjects, Streams etc. I would re-iterate that this class I like a hook, which lets you tap into different events happening in your application, alongside creating your own logic / behaviour.
