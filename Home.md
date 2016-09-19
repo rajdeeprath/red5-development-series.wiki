@@ -45,7 +45,7 @@
 
 <br>
 
-#### LESSON 7 - [THE APPPLICATION ADAPTER - RED5 APPLICATION ENTRYPOINT](#)
+#### LESSON 7 - [THE APPPLICATION ADAPTER - RED5 APPLICATION ENTRYPOINT](#The-Application-Adapter-:-Red5-Application-EntryPoint)
 
 <br>
 
