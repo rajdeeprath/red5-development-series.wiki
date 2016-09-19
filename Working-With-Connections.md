@@ -53,7 +53,7 @@ return super.appConnect(arg0, arg1);
 
 #### Storing data about the connection
 
-You cancan store simple / complex data on the IConnection object itself, since it is capable of storing attributes on itself. To store a simple information such as a username on a client connection, you can do the following. 
+You can store simple / complex data on the IConnection object itself, since it is capable of storing attributes on itself. To store a simple information such as a username on a client connection, you can do the following. 
 ```
 @Override
 public boolean appConnect(IConnection conn, Object[] arg1) {
