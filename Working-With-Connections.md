@@ -1,6 +1,6 @@
 Red5 is a very versatile media server.The open source version supports RTMP, Websockets, whereas the professional version augments with RTSP, HLS, and WebRTC connections. Since this is our open source targeted topic. Within Red5 server, all standard connections (other than HLS, WebRTC, and WebSockets) conform to the `IConnection` interface. WebSocket connections, on the other hand, are of type `WebSocketConnection`. 
 
-We shall initially go about handling the `IConnection` type connections and then take a brief look at `WebSocketConnection` for WebSockets.
+This section will discuss only the `IConnection` object here. We will look at `WebSocketConnection` in details when we go over `WebSockets` in details (in later lessons).
 
  
 
