@@ -62,6 +62,8 @@ return super.appConnect(arg0, arg1);
 }
 ```
 
+you can then use the `getAttribute` method to fetch the attribute value at any other part of the code.
+
 
 #### Getting a  list of all connections
 
@@ -76,8 +78,7 @@ public Set<IConnection> getAllConnections()
 
 
 
-#### Identifying a Connection By Id
-
+#### Identifying a Connection
 Connections in Red5, are managed sessions with a special session id attached to them. Within a connected lifespan, the session ID does not change. You can use this to identify a connection / client. The following code snippet can be used to fetch the current connection's ID.
 
 ```
