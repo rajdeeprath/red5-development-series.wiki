@@ -18,7 +18,7 @@ Let us see as few short snippet based examples on how we can interact with the `
 
 ***
 
-##### ACCESSING THE CURRENT CONNECTION
+#### ACCESSING THE CURRENT CONNECTION
 
 While each handler does provide the `IConnection` object associated with the connection that causes it to be triggered (such as appConnect or appDisconnect handlers), sometimes you just need to access the current client connection. "CurrentConnection" in this context means, **the connection which causes the code to be triggered.**
 
@@ -30,16 +30,24 @@ IConnection conn = Red5.getConnectionLocal();
 
 
 
-##### ACCESSING THE CURRENT CONNECTION
+#### Disconnecting a connection
 
-While each handler does provide the `IConnection` object associated with the connection that causes it to be triggered (such as appConnect or appDisconnect handlers), sometimes you just need to access the current client connection. "CurrentConnection" in this context means, **the connection which causes the code to be triggered.**
-
-To access the `IConnection` associated with the current(accessing) connection inside any method use the following code :
+You can disconnect a connection from within a handler or a custom method. To disconnect the current(accessing) connection from the application you can use the following snippet from  within any method or handler.
 
 ```
 IConnection conn = Red5.getConnectionLocal(); 
+conn.close();
 ```
 
+Or, to close the connection of a client attempting to connect, immediately you can do the following.
 
+ 
+```
+@Override
+public boolean appConnect(IConnection conn, Object[] arg1) {
+conn.close();
+return super.appConnect(arg0, arg1);
+}
+```
 
 
