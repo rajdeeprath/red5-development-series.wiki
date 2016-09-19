@@ -96,3 +96,8 @@ conn.invoke("someClientMethod", new Object[]{1,"hi",true});
 ```
 
 There are other variations of the `invoke` method. I suggest you to explore them on your own to learn more about them.
+
+
+### CONCLUSION
+
+While these are a few instances of how you van interact with the `IConnection` object in Red5, its certainly limited to this in any way. You can a lot more as you move through the development process yourself.
