@@ -68,7 +68,7 @@
 
 <br>
 
-#### LESSON 12- [WORKING WITH CONNECTIONS](#)
+#### LESSON 12- [WORKING WITH CONNECTIONS](Working-With-Connections)
 
 <br>
 
