@@ -30,7 +30,7 @@ This lesson is not directly development related, but more of a bonus lesson in t
 <br>
 
 
-### BROADCASTER SETUP
+#### BROADCASTER SETUP
 
 
 *  Download & install “Adobe Flash Media Live Encoder” from adobe’s website via the li9nk below:
@@ -50,6 +50,8 @@ For our setup we will be using the application called “live”. This applicati
 
 **demo** : Specifies the name of the stream that we will be publishing.
 
+
+#### PUBLISHING TO RED5
 
 * Press the **Connect** button to connect to the media server endpoint. Once connected the button label changes to **disconnect**.
 
