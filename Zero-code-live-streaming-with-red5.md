@@ -57,3 +57,8 @@ For our setup we will be using the application called “live”. This applicati
 * Press the **Connect** button to connect to the media server endpoint. Once connected the button label changes to **disconnect**.
 
 * Press the **Start** button to start broadcasting to the server. Once publishing starts you will be able to see the same in flash media live encoder log window.
+
+
+This concludes the broadcast process. Now you are successfully publishing a stream called “demo” to your media server endpoint “rtmp://localhost/live“. Flash media live encoder is the encoding software which captures raw data from your camera and/or microphone device(s) and encodes them into a single stream called demo using industry standard codecs.
+
+Next we'll set up the subscribe process and see how to consume the broadcast stream.
