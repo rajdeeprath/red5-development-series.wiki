@@ -6,6 +6,10 @@ This lesson is not directly development related, but more of a bonus lesson in t
 
 ### PREREQUISITE
 
-You should have installed your media server properly on the host system where it is intended to run. The server start-up should be without errors or warnings. This also means that all prerequisites for Red5 media server should have been met.
+* You should have installed your media server properly on the host system where it is intended to run. The server start-up should be without errors or warnings. This also means that all prerequisites for Red5 media server should have been met.
+
+* Flash player should be installed (For playback of live stream)
+
+* You must have a web-cam device with integrated microphone (For publishing the live stream)
 
 
