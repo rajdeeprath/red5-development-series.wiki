@@ -94,5 +94,13 @@ You should now be able to view the live stream feed that you are broadcasting fr
 
 The flash plugin decodes the stream received from red5 media server and delegates the video player to render the stream (audio + video) on your system
 
+<br>
 
 >>Note: When using Red5pro you can target mobile devices using HTML5 standard video tag for browser or use a platform specific SDK (IOS and android) for application based deployment.
+
+<br>
+
+
+#### CONCLUSION:
+
+As you might have noticed, we were able to complete a simple set-up involving the broadcast and subscribe of a live stream without having to code anything.
