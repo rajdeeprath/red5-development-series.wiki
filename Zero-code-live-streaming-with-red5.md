@@ -47,9 +47,10 @@ For our setup we will be using the application called “live”. This applicati
 5. Run the previously installed , "Flash media live encoder" software on your system and  enter the following url in **FMS Url text field**: **rtmp://localhost/live** and then enter the following in the Stream text field : **demo**
 
 **rtmp://localhost/live** : Specifies the **live** application in Red5 media server as the streaming application.
+
 **demo** : Specifies the name of the stream that we will be publishing.
 
 
-    Press the connect button to connect to the media server endpoint. Once connected the button label changes to “disconnect”
+6. Press the **Connect** button to connect to the media server endpoint. Once connected the button label changes to **disconnect**.
 
-    Press the Start button to start broadcasting to the server. Once publishing starts you will be able to see the same in flash media live encoder log window.
+7. Press the **Start** button to start broadcasting to the server. Once publishing starts you will be able to see the same in flash media live encoder log window.
