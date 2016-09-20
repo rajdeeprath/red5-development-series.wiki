@@ -4,6 +4,8 @@ To set-up you do not need to know about programming applications or Java. Red5 o
 
 This lesson is not directly development related, but more of a bonus lesson in this series, which intends to show how easy it is to set-up live streaming with red5 media server in **minutes**.
 
+---
+
 ### PREREQUISITE
 
 * You should have installed your media server properly on the host system where it is intended to run. The server start-up should be without errors or warnings. This also means that all prerequisites for Red5 media server should have been met.
