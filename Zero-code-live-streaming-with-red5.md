@@ -29,7 +29,7 @@ This lesson is not directly development related, but more of a bonus lesson in t
 
 <br>
 
-
+---
 #### BROADCASTER SETUP
 
 
@@ -62,3 +62,29 @@ For our setup we will be using the application called “live”. This applicati
 This concludes the broadcast process. Now you are successfully publishing a stream called “demo” to your media server endpoint **rtmp://localhost/live**. Flash media live encoder is the encoding software which captures raw data from your camera and/or microphone device(s) and encodes them into a single stream called demo using industry standard codecs.
 
 Next we'll set up the subscribe process and see how to consume the broadcast stream.
+
+<br>
+
+---
+
+#### SUBSCRIBER SETUP
+
+
+* Ensure that you have the latest flash plugin installed on your system. To check for flash player or download visit this url: [https://get.adobe.com/flashplayer/](https://get.adobe.com/flashplayer/)
+
+* Once flash player is installed we shall load a sample flash based video player to view the stream. To do so launch a new browser instance and visit the following url: [https://rajdeeprath.github.io/red5-server/player/](https://rajdeeprath.github.io/red5-server/player/)
+
+* Configure the settings as shown in the image below. Note the **src** field  value.
+
+* Hit the “Preview and generate button” to generate the sample player.
+
+* Click the play button to start subscribing to the stream. 
+
+You should now be able to view the live stream feed that you are broadcasting from adobe flash media live encoder. The player we used is a open sourced sample player. When deploying your streaming setup, you can use an existing player such as jwplayer of flowplayer or this sample player (adobe strobe media playback).
+
+The flash plugin decodes the stream received from red5 media server and delegates the video player to render the stream (audio + video) on your system
+
+
+>>Note: When using Red5pro you can target mobile devices using HTML5 standard video tag for browser or use a platform specific SDK (IOS and android) for application based deployment.
+
+* 
