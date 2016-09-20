@@ -33,24 +33,24 @@ This lesson is not directly development related, but more of a bonus lesson in t
 ### BROADCASTER SETUP
 
 
-1. Download & install “Adobe Flash Media Live Encoder” from adobe’s website via the li9nk below:
+*  Download & install “Adobe Flash Media Live Encoder” from adobe’s website via the li9nk below:
 [http://offers.adobe.com/en/na/leap/landings/fmle3.html](http://offers.adobe.com/en/na/leap/landings/fmle3.html)
 
-2. Make sure your web-cam device is properly installed and connect to you computer system
+* Make sure your web-cam device is properly installed and connect to you computer system
 
-3. Make sure your red5 media server is started & running. Ensure that your personal firewall does not block port **1935** which is the default RTMP port used by red5.
+* Make sure your red5 media server is started & running. Ensure that your personal firewall does not block port **1935** which is the default RTMP port used by red5.
 
-4. When you download the latest Red5 media server distribution, you automatically procure the server side applications along with it. These applications can be found in **{RED5HOME}/webapps/** directory. 
+* When you download the latest Red5 media server distribution, you automatically procure the server side applications along with it. These applications can be found in **{RED5HOME}/webapps/** directory. 
 
 For our setup we will be using the application called “live”. This application will serve as a unique point in the media server where a user connects.
 
-5. Run the previously installed , "Flash media live encoder" software on your system and  enter the following url in **FMS Url text field**: **rtmp://localhost/live** and then enter the following in the Stream text field : **demo**
+* Run the previously installed , "Flash media live encoder" software on your system and  enter the following url in **FMS Url text field**: **rtmp://localhost/live** and then enter the following in the Stream text field : **demo**
 
 **rtmp://localhost/live** : Specifies the **live** application in Red5 media server as the streaming application.
 
 **demo** : Specifies the name of the stream that we will be publishing.
 
 
-6. Press the **Connect** button to connect to the media server endpoint. Once connected the button label changes to **disconnect**.
+* Press the **Connect** button to connect to the media server endpoint. Once connected the button label changes to **disconnect**.
 
-7. Press the **Start** button to start broadcasting to the server. Once publishing starts you will be able to see the same in flash media live encoder log window.
+* Press the **Start** button to start broadcasting to the server. Once publishing starts you will be able to see the same in flash media live encoder log window.
