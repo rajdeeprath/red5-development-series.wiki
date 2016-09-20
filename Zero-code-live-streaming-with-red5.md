@@ -50,9 +50,12 @@ For our setup we will be using the application called “live”. This applicati
 
 **demo** : Specifies the name of the stream that we will be publishing.
 
-<br>
 
-#### PUBLISHING TO RED5
+<br>
+---
+
+
+#### PUBLISHING STREAM TO RED5
 
 * Press the **Connect** button to connect to the media server endpoint. Once connected the button label changes to **disconnect**.
 
@@ -63,8 +66,8 @@ This concludes the broadcast process. Now you are successfully publishing a stre
 
 Next we'll set up the subscribe process and see how to consume the broadcast stream.
 
-<br>
 
+<br>
 ---
 
 #### SUBSCRIBER SETUP
@@ -77,6 +80,13 @@ Next we'll set up the subscribe process and see how to consume the broadcast str
 * Configure the settings as shown in the image below. Note the **src** field  value.
 
 * Hit the “Preview and generate button” to generate the sample player.
+
+
+<br>
+---
+
+#### SUBSCRIBING TO THE STREAM FROM RED5
+
 
 * Click the play button to start subscribing to the stream. 
 
