@@ -15,11 +15,13 @@ This lesson is not directly development related, but more of a bonus lesson in t
 * You must have a web-cam device with integrated microphone (For publishing the live stream)
 
 
+<br>
 
-### COMPONENTS OF SIMPLE LIVE STREAMING SETUP
 
-* Broadcaster entity / user - (Broadcaster)
-* Broadcasting software / hardware to encode the stream into a supported format - (Adobe flash media live encoder)
-* Media server to receive published stream and relay the same to subscribers - (Red5 media server)
-* Subscriber entity / user - (Subscriber)
-* Subscribing software / hardware to decode the stream and render it on screen - Adobe Flash player
+### COMPONENTS OF SIMPLE LIVE STREAMING SET-UP
+
+* Broadcaster entity / user - (**Broadcaster**)
+* Broadcasting software / hardware to encode the stream into a supported format - (**Adobe flash media live encoder**)
+* Media server to receive published stream and relay the same to subscribers - (**Red5 media server**)
+* Subscriber entity / user - (**Subscriber**)
+* Subscribing software / hardware to decode the stream and render it on screen - (**Adobe Flash player**)
