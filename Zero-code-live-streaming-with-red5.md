@@ -82,9 +82,7 @@ Next we'll set up the subscribe process and see how to consume the broadcast str
 
 * Once flash player is installed we shall load a sample flash based video player to view the stream. To do so launch a new browser instance and visit the following url: [https://rajdeeprath.github.io/red5-server/player/](https://rajdeeprath.github.io/red5-server/player/)
 
-* Configure the settings as shown in the image below. Note the **src** field  value.
-
-**rtmp://localhost/live/demo**
+* Configure the settings as shown in the image below. Note the **src** field  value : **rtmp://localhost/live/demo**
 
 
 * Hit the “Preview and generate button” to generate the sample player.
