@@ -46,6 +46,8 @@ For our setup we will be using the application called “live”. This applicati
 
 * Run the previously installed , "Flash media live encoder" software on your system and  enter the following url in **FMS Url text field**: **rtmp://localhost/live** and then enter the following in the Stream text field : **demo**
 
+![Flash media live encoder UI](http://flashvisions.com/wp-content/uploads/2016/09/fmle-1-1024x769.png)
+
 **rtmp://localhost/live** : Specifies the **live** application in Red5 media server as the streaming application.
 
 **demo** : Specifies the name of the stream that we will be publishing.
@@ -60,6 +62,9 @@ For our setup we will be using the application called “live”. This applicati
 * Press the **Connect** button to connect to the media server endpoint. Once connected the button label changes to **disconnect**.
 
 * Press the **Start** button to start broadcasting to the server. Once publishing starts you will be able to see the same in flash media live encoder log window.
+
+
+![Flash media live encoder publishing](http://flashvisions.com/wp-content/uploads/2016/09/fmle-2-1024x774.png)
 
 
 This concludes the broadcast process. Now you are successfully publishing a stream called “demo” to your media server endpoint **rtmp://localhost/live**. Flash media live encoder is the encoding software which captures raw data from your camera and/or microphone device(s) and encodes them into a single stream called demo using industry standard codecs.
