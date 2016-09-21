@@ -106,6 +106,10 @@ The flash plugin decodes the stream received from red5 media server and delegate
 
 <br>
 
+![Red5 media server logging](http://flashvisions.com/wp-content/uploads/2016/09/red5-publish-playback-1024x556.png)
+
+<br>
+
 >>Note: When using Red5pro you can target mobile devices using HTML5 standard video tag for browser or use a platform specific SDK (IOS and android) for application based deployment.
 
 <br>
