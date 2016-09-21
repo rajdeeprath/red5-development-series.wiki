@@ -87,6 +87,8 @@ Next we'll set up the subscribe process and see how to consume the broadcast str
 * Hit the “Preview and generate button” to generate the sample player.
 
 
+![Strobe media player setup](http://flashvisions.com/wp-content/uploads/2016/09/strobe-1-1024x621.png)
+
 <br>
 ---
 
@@ -98,6 +100,9 @@ Next we'll set up the subscribe process and see how to consume the broadcast str
 You should now be able to view the live stream feed that you are broadcasting from adobe flash media live encoder. The player we used is a open sourced sample player. When deploying your streaming setup, you can use an existing player such as jwplayer of flowplayer or this sample player (adobe strobe media playback).
 
 The flash plugin decodes the stream received from red5 media server and delegates the video player to render the stream (audio + video) on your system
+
+
+![Strobe media player playing](http://flashvisions.com/wp-content/uploads/2016/09/strobe-2-playing-1024x625.png)
 
 <br>
 
