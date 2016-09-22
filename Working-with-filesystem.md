@@ -242,7 +242,7 @@ e.printStackTrace();
  ---
  
  
- ### EXTENDING WHAT WE LEARNED HERE:
+ ###EXTENDING WHAT WE LEARNED HERE:
  
  You can extend and apply the concepts of file handling that we learned in this section to loading SQLLite database files, Writing images, database configurations, json files and much more. The implementation of it is a food for the curious minds.
 
