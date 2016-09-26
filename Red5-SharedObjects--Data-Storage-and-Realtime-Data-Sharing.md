@@ -46,6 +46,8 @@ Server side SharedOnbjects are created  and manipulated on the server side (Red5
 
 * **Non-Persistent** : SharedObjects which are mapped in memory and hence do no persist. A non-persistent SharedObject is lost in the event of a server reboot.
 
+Each relevant platform API (Server side or Client side) provides an optional Boolean parameter in its SharedObject creation function, to specify whether a persistent SharedObject is needed or a Non-Persistent one.
+
 ---
 
 <br>
