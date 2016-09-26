@@ -51,8 +51,8 @@
 
 #### LESSON 8 - [SHARED OBJECTS - DATA STORAGE AND SHARING](Red5-SharedObjects--Data-Storage-and-Realtime-Data-Sharing)
 
-* [CLIENT SIDE REMOTE SHARED OBJECTS]()
-* [SERVER SIDE SHARED OBJECTS]()
+* [CLIENT SIDE REMOTE SHARED OBJECTS](Red5-SharedObjects--Data-Storage-and-Realtime-Data-Sharing#client-side-sharedobject-initialization)
+* [SERVER SIDE SHARED OBJECTS](Red5-SharedObjects--Data-Storage-and-Realtime-Data-Sharing#server-side-sharedobject-initialization)
 
 <br>
 
