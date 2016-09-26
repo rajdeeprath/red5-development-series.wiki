@@ -1,6 +1,8 @@
 Other than being an excellent media server for streaming audio /video , Red5 is also a top-notch real-time data communication server. You can build exotic applications such for real-time messaging (chat), real-time data collection (IOT sensors), real-time data processing and publishing (real-time graphs) and much more.
 
-A reliable underlying software tech used in data distribution / publishing applications is the SharedObject. SharedObjkects were introduced by Adobe Flash a good few years ago. Now even as Flash has faded into the past, SharedObjects are still growing strong. In the context of a real-time media server, a SharedObject is like a remote data bucket. As soon as you make any changes to this bucket, all subscribed points will automatically know about it. This is very useful in sending data broadcasts over a channel.
+The underlying tech used in data distribution / publishing applications is the SharedObject. SharedObjkects were introduced by Adobe Flash a good few years ago. Now even as Flash has faded into the past, SharedObjects are still growing strong. In the context of a real-time media server, a SharedObject is like a remote data bucket. As soon as you make any changes to this bucket, all subscribed points will automatically know about it. This is very useful in sending data broadcasts over a channel.
+
+![Shared Object Read Write Ops](http://flashvisions.com/wp-content/uploads/2016/09/so-read-write.png)
 
 <br>
 
