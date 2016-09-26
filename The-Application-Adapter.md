@@ -76,13 +76,6 @@ Similarly to see what other handlers are available for use, you can do the follo
 
 [http://red5.org/javadoc/red5-server/org/red5/server/adapter/MultiThreadedApplicationAdapter.html](http://red5.org/javadoc/red5-server/org/red5/server/adapter/MultiThreadedApplicationAdapter.html)
 
-OR
-
-[http://server.itapcorp.com/streaming/red5/doc/api/org/red5/server/adapter/MultiThreadedApplicationAdapter.html](http://server.itapcorp.com/streaming/red5/doc/api/org/red5/server/adapter/MultiThreadedApplicationAdapter.html)
-
-OR
-
-Self-generate documentation using maven : [https://maven.apache.org/plugins/maven-javadoc-plugin/](https://maven.apache.org/plugins/maven-javadoc-plugin/) from the red5-server project: [https://github.com/Red5/red5-server](https://github.com/Red5/red5-server)
 
 
 We shall take a look at methods and handlers of the Application class as we progress through this series.
