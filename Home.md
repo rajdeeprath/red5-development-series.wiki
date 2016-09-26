@@ -33,7 +33,7 @@
 * 4B - [CREATING AN APPLICATION USING THE RED5-ECLIPSE PLUGIN](Creating-a-red5-application-using-the-red5-eclipse-plugin)
 
 &nbsp;&nbsp;
-* 4C - [CREATING AN APPLICATION USING MAVEN](Creating-a-red5-application-using-maven)
+* 4C - [CREATING AN APPLICATION USING MAVEN](Creating-a-red5-application-using-maven) [ TO BE REVISED ]
 
  <br>
 
