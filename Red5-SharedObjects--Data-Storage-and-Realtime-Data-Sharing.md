@@ -125,6 +125,16 @@ trace(prop + "=>"+ so.data[prop]);
 
 <br>
 
+#### EXAMPLE
+---
+
+The Red5 open source repository has a great example on client SharedObject handling. Checkout the flash example repository [https://github.com/Red5/red5-flash](https://github.com/Red5/red5-flash) and download the Shared Ball demo application: [https://github.com/Red5/red5-flash/blob/master/BallControl.fla](https://github.com/Red5/red5-flash/blob/master/BallControl.fla).
+
+>>NOTE : You need Flash IDE to view the **fla** file.
+
+
+<br>
+
 ### SERVER SIDE SHAREDOBJECT HANDLING
 ---
 
