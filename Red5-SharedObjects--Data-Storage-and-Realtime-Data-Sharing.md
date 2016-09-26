@@ -2,8 +2,12 @@ Other than being an excellent media server for streaming audio /video , Red5 is 
 
 A reliable underlying software tech used in data distribution / publishing applications is the SharedObject. SharedObjkects were introduced by Adobe Flash a good few years ago. Now even as Flash has faded into the past, SharedObjects are still growing strong. In the context of a real-time media server, a SharedObject is like a remote data bucket. As soon as you make any changes to this bucket, all subscribed points will automatically know about it. This is very useful in sending data broadcasts over a channel.
 
+<br>
 
 ### IN THE CONTEXT OF RED5, SHARED OBJECTS ARE CREATED / MANAGED IN TWO WAYS:
+---
+
+<br>
 
 #### Client Side : 
 
@@ -31,9 +35,10 @@ Server side SharedOnbjects are created  and manipulated on the server side (Red5
 
 ---
 
+<br>
 
 ### RED5 SHARED OBJECTS ARE TWO TYPES :
-
+---
 
 * **Persistent** : SharedObjects which are mapped to an actual file storage for data persistence. A Persistent SharedObject will retain data even after a server reboot.
 
