@@ -109,6 +109,8 @@ trace(prop + "=>"+ so.data[prop]);
 
 ---
 
+SERVER SIDE SHAREDOBJECT INITIALIZATION
+
 
 #### CREATING A SHAREDOBJECT
 
