@@ -13,7 +13,8 @@ You can obtain red5 open source media server from its GitHub repository: [GITHUB
 * 1Gb Ethernet card recommended (multiple network cards and 10Gb card also supported)
 * Java 1.7 or greater is required to run Red5
 * OS: Windows , Linux, Macintosh
-For Linux: Any standard distribution can be used, although Ubuntu is recommended.
+
+>>For Linux: Any standard distribution can be used, although Ubuntu is recommended.
 
 
 #### RED5 ESSENTIAL CHECKLIST
