@@ -44,7 +44,7 @@ Server side SharedOnbjects are created  and manipulated on the server side (Red5
 ---
 
 
-### CLIENT SIDE SHAREDOBJECT INITIALIZATION
+### CLIENT SIDE SHAREDOBJECT HANDLING
 
 
 Red5 SharedObjects can be created from client side over RTMP / RTMPT / RTMPE connection using a compatible manipulation API. The most commonly used client side platform for SharedObject creation and manipulation is the Flash ecosystem, whose As3 language provides all the necessary APIs to work with SharedObjects.
@@ -109,7 +109,7 @@ trace(prop + "=>"+ so.data[prop]);
 
 ---
 
-### SERVER SIDE SHAREDOBJECT INITIALIZATION
+### SERVER SIDE SHAREDOBJECT HANDLING
 
 
 #### CREATING A SHAREDOBJECT
