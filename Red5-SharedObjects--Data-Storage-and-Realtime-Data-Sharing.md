@@ -33,8 +33,6 @@ Server side SharedOnbjects are created  and manipulated on the server side (Red5
     Server-side data collection
 
 
----
-
 <br>
 
 ### RED5 SHARED OBJECTS ARE TWO TYPES :
@@ -48,15 +46,19 @@ Server side SharedOnbjects are created  and manipulated on the server side (Red5
 
 ---
 
+<br>
 
 ### CLIENT SIDE SHAREDOBJECT HANDLING
-
+---
 
 Red5 SharedObjects can be created from client side over RTMP / RTMPT / RTMPE connection using a compatible manipulation API. The most commonly used client side platform for SharedObject creation and manipulation is the Flash ecosystem, whose As3 language provides all the necessary APIs to work with SharedObjects.
 
 The below code shows how we connect to the media server using a NetConnection. Once we are connected to the server, we initialize a Remote SharedObject over the existing connection and attach a change lister to it. The change handler is triggered whenever there a change made to the SharedObject’ data, either by a client or by the server.
 
+<br>
+
 #### CREATING A SHAREDOBJECT
+---
 
 ```
 var nc:NetConnection = new NetConnection();
@@ -84,7 +86,10 @@ function syncHandler(event:SyncEvent):void
 }
 ```
 
+<br>
+
 #### UPDATING A PROPERTY
+---
 
 You can update attributes on the SharedObject’s data from the client side, using the ‘setProperty’ method.
 
@@ -95,8 +100,10 @@ so.setProperty(property,newValue);
 }
 ```
 
+<br>
 
 #### HANDING CHANGE NOTIFICATIONS
+---
 
 
 The sync handler attached to the SharedObject on ‘SyncEvent’, is triggered whenever there is a change to the data of the SharedObject. You can read the data using SharedObject.data from the SharedObject. Optionally iterate over all properties as shown below. The Sync event object also carries a property called ‘changeList’, which has precise information about what properties were changed in the update. For more information browse through the official Adobe documentation page: http://help.adobe.com/en_US/FlashPlatform/reference/actionscript/3/flash/events/SyncEvent.html
@@ -112,12 +119,14 @@ trace(prop + "=>"+ so.data[prop]);
 }
 ```
 
----
+<br>
 
 ### SERVER SIDE SHAREDOBJECT HANDLING
+---
 
-
+<br>
 #### CREATING A SHAREDOBJECT
+---
 
 The code below demonstrates a method called getSharedObject, which is used to quickly get a new SharedObject and attach an `ISharedObjectListener` type object to it for observation using `addSharedObjectListener`.
 
@@ -190,7 +199,9 @@ public void onSharedObjectUpdate(ISharedObjectBase so, String key, Object value)
 }
 ```
 
+<br>
 #### UPDATING A PROPERTY
+---
 
 
 Once your SharedObject has been created, you can make changes to it by writing attributes to it. There are two ways to update a SharedObject on the server side. You can update a single attribute at a time or update multiple attributes at once. Use the latter method if you have multiple attributes to update and do not wish to trigger a change event every time.
@@ -256,8 +267,9 @@ else
 }
 ```
 
-
+<br>
 #### HANDING CHANGE NOTIFICATIONS
+---
 
 The ISharedObjectListener object which is attached to a SharedObject via ‘addSharedObjectListener’, provides information and hooks to operations performed on the SharedObject.
 
