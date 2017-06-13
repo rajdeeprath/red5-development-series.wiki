@@ -108,7 +108,8 @@ public void streamPublishStart(IBroadcastStream stream) {
 
 try 
 {
-   stream.saveAs(stream.getPublishedName(), false);
+   ClientBroadcastStream bStream = (ClientBroadcastStream) stream;
+   bStream .saveAs(bStream .getPublishedName(), false);
 } 
 catch (IOException | ResourceNotFoundException | ResourceExistException e) {
     e.printStackTrace();
@@ -122,6 +123,37 @@ super.streamPublishStart(stream);
 &nbsp;
 
 The second parameter of the saveas method defines whether recordings are overwritten or appended. Recorded streams are stored in your application's stream directory by default.
+
+
+&nbsp;
+<h4>STOP A RECORDING</h4>
+&nbsp;
+
+Similarly to stop an ongoing record of a live stream we use the stopRecording method of the ClientBroadcastStream class. [http://red5.org/javadoc/red5-server-common/org/red5/server/stream/ClientBroadcastStream.html#stopRecording--](#http://red5.org/javadoc/red5-server-common/org/red5/server/stream/ClientBroadcastStream.html#stopRecording--)
+
+The following snippet shows how to stop recording a live stream.
+
+```
+
+public void stopRecording(IBroadcastStream stream) {
+
+try 
+{
+   ClientBroadcastStream bStream = (ClientBroadcastStream) stream;
+   if(bStream.isRecording()) {
+      bStream.stopRecording();
+   }
+} 
+catch (IOException | ResourceNotFoundException | ResourceExistException e) {
+    e.printStackTrace();
+}
+
+super.streamPublishStart(stream);
+}
+
+```
+
+
 
 &nbsp;
 <h4>CLOSING A STREAM FROM SERVER</h4>
