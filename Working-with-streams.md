@@ -21,7 +21,7 @@ In a Red5 application main class (MultiThreadedApplicationAdapter), you will fi
 
 &nbsp;
 
-<span class="br0">[</span>ccie_html<span class="br0">]</span>
+```
 
 @Override
 public void streamBroadcastClose(IBroadcastStream arg0) {
@@ -65,8 +65,7 @@ public void streamSubscriberStart(ISubscriberStream stream) {
 super.streamSubscriberStart(stream);
 }
 
-<span class="br0">[</span><span class="sy0">/</span>ccie_html<span class="br0">]</span>
-
+```
 &nbsp;
 
 <hr />
@@ -103,24 +102,22 @@ To record a live stream we use the saveas method of the IBroadcastStream class. 
 
 The following snippet shows how to record a live stream as soon as it starts.
 
-<span class="br0">[</span>ccie_html<span class="br0">]</span>
-
+```
 @Override
 public void streamPublishStart(IBroadcastStream stream) {
-// TODO Auto-generated method stub
 
-try {
-stream.saveAs(stream.getPublishedName(), false);
-} catch (IOException | ResourceNotFoundException
-| ResourceExistException e) {
-// TODO Auto-generated catch block
-e.printStackTrace();
+try 
+{
+   stream.saveAs(stream.getPublishedName(), false);
+} 
+catch (IOException | ResourceNotFoundException | ResourceExistException e) {
+    e.printStackTrace();
 }
 
 super.streamPublishStart(stream);
 }
 
-<span class="br0">[</span><span class="sy0">/</span>ccie_html<span class="br0">]</span>
+```
 
 &nbsp;
 
@@ -136,17 +133,14 @@ The snippet below shows how we can close a broadcast stream as it starts, thereb
 
 &nbsp;
 
-<span class="br0">[</span>ccie_html<span class="br0">]</span>
-
+```
 @Override
 public void streamBroadcastStart(IBroadcastStream stream) {
-// TODO Auto-generated method stub
-stream.close();
-super.streamBroadcastStart(stream);
+ stream.close();
+ super.streamBroadcastStart(stream);
 }
 
-<span class="br0">[</span><span class="sy0">/</span>ccie_html<span class="br0">]</span>
-
+```
 &nbsp;
 
 &nbsp;
@@ -157,11 +151,9 @@ Sometimes it may be important for your project to collect live statistics abou
 
 &nbsp;
 
-<span class="br0">[</span>ccie_html<span class="br0">]</span>
-
+```
 @Override
 public void streamBroadcastStart(IBroadcastStream stream) {
-// TODO Auto-generated method stub
 
 IClientBroadcastStream broadcastStream = (IClientBroadcastStream) stream;
 IClientBroadcastStreamStatistics stats = broadcastStream.getStatistics();
@@ -169,8 +161,7 @@ IClientBroadcastStreamStatistics stats = broadcastStream.getStatistics();
 super.streamBroadcastStart(stream);
 }
 
-<span class="br0">[</span><span class="sy0">/</span>ccie_html<span class="br0">]</span>
-
+```
 &nbsp;
 
 You can explore the 'IClientBroadcastStreamStatistics' class for more details http://red5.org/javadoc/red5-server-common/org/red5/server/api/statistics/IClientBroadcastStreamStatistics.html
@@ -192,8 +183,7 @@ Let us see how we can create a simple server side stream. The snippet below show
 
 &nbsp;
 
-<span class="br0">[</span>ccie_html<span class="br0">]</span>
-
+```
 @Override
 public boolean appStart(IScope arg0)
 {
@@ -206,8 +196,7 @@ serverStream.start();
 return super.appStart(arg0);
 }
 
-<span class="br0">[</span><span class="sy0">/</span>ccie_html<span class="br0">]</span>
-
+```
 &nbsp;
 
 The media to be added, must exist in your 'streams' directory. ie: the default streams location for your red application.
