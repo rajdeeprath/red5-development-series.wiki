@@ -90,7 +90,7 @@ super.streamSubscriberStart(stream);
 
 You can explore more handlers by looking up the MultiThreadedApplicationAdapter or ApplicationAdapter class on official java docs.
 
-> If you notice ClientBroadcastStream is the actual class representing a broadcast stream from a publisher, whereas the IBroadcastStream interface is a generic way to represent a broadcast stream. Hence we can cast an IBroadcastStream to a ClientBroadcastStream. For more info take a look at the Javadoc for IBroadcastStream: http://red5.org/javadoc/red5-server-common/org/red5/server/api/stream/IBroadcastStream.html
+> If you look at the class hierarchy, ClientBroadcastStream is the actual class representing a broadcast stream from a publisher, whereas the IBroadcastStream interface is a generic way to represent a broadcast stream. Hence we can cast an IBroadcastStream to a ClientBroadcastStream. For more info take a look at the Javadoc for IBroadcastStream: http://red5.org/javadoc/red5-server-common/org/red5/server/api/stream/IBroadcastStream.html
 
 &nbsp;
 
