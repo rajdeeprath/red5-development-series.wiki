@@ -90,6 +90,8 @@ super.streamSubscriberStart(stream);
 
 You can explore more handlers by looking up the MultiThreadedApplicationAdapter or ApplicationAdapter class on official java docs.
 
+> If you notice ClientBroadcastStream is the actual class representing a broadcast stream from a publisher, whereas the IBroadcastStream interface is a generic way to represent a broadcast stream. Hence we can cast an IBroadcastStream to a ClientBroadcastStream. For more info take a look at the Javadoc for IBroadcastStream: http://red5.org/javadoc/red5-server-common/org/red5/server/api/stream/IBroadcastStream.html
+
 &nbsp;
 
 <hr />
@@ -109,7 +111,9 @@ public void streamPublishStart(IBroadcastStream stream) {
 try 
 {
    ClientBroadcastStream bStream = (ClientBroadcastStream) stream;
-   bStream .saveAs(bStream .getPublishedName(), false);
+   if(!bStream.isRecording()) {
+      bStream .saveAs(bStream .getPublishedName(), false);
+   }   
 } 
 catch (IOException | ResourceNotFoundException | ResourceExistException e) {
     e.printStackTrace();
@@ -131,7 +135,6 @@ The second parameter of the saveas method defines whether recordings are overwri
 
 Similarly to stop an ongoing record of a live stream we use the stopRecording method of the ClientBroadcastStream class. http://red5.org/javadoc/red5-server-common/org/red5/server/stream/ClientBroadcastStream.html#stopRecording--
 
-> If you notice ClientBroadcastStream is the actual class representing a broadcast stream from a publisher, whereas the IBroadcastStream interface is a generic way to represent a broadcast stream. Hence we can cast an IBroadcastStream to a ClientBroadcastStream. For more infor take a look at the javadoc for IBroadcastStream : http://red5.org/javadoc/red5-server-common/org/red5/server/api/stream/IBroadcastStream.html
 
 The following snippet shows how to stop recording a live stream.
 
