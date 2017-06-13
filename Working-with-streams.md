@@ -129,7 +129,9 @@ The second parameter of the saveas method defines whether recordings are overwri
 <h4>STOP A RECORDING</h4>
 &nbsp;
 
-Similarly to stop an ongoing record of a live stream we use the stopRecording method of the ClientBroadcastStream class. [http://red5.org/javadoc/red5-server-common/org/red5/server/stream/ClientBroadcastStream.html#stopRecording--](#http://red5.org/javadoc/red5-server-common/org/red5/server/stream/ClientBroadcastStream.html#stopRecording--)
+Similarly to stop an ongoing record of a live stream we use the stopRecording method of the ClientBroadcastStream class. http://red5.org/javadoc/red5-server-common/org/red5/server/stream/ClientBroadcastStream.html#stopRecording--
+
+> If you notice ClientBroadcastStream is the actual class representing a broadcast stream from a publisher, whereas the IBroadcastStream interface is a generic way to represent a broadcast stream. Hence we can cast an IBroadcastStream to a ClientBroadcastStream. For more infor take a look at the javadoc for IBroadcastStream : http://red5.org/javadoc/red5-server-common/org/red5/server/api/stream/IBroadcastStream.html
 
 The following snippet shows how to stop recording a live stream.
 
