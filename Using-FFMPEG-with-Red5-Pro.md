@@ -1,17 +1,16 @@
 # Using FFMPEG with Red5 Pro
 
-
- * [Introduction](#)
- * [Understanding Red5 pro resources](#)
- * [Publishing s stream to Red5 pro](#)
-   * [Publish from devices](#)
-   * [Publish from file](#)
- * [Reading a stream from Red5 pro](#)
- * [Re-streaming using ffmpeg](#)
-   * [Multi Bitrate streaming](#)
- * [Transcoding streams with ffmpeg](#)
- * [Red5 pro - FFmpeg misc examples](#)
- * [Conclusion]()#
+ * [Introduction](#introduction)
+ * [Understanding Red5 pro resources](#understanding-red5-pro-resources)
+ * [Publishing s stream to Red5 pro](#publishing-stream-to-red5-pro)
+   * [Publish from devices](#publish-from-devices)
+   * [Publish from file](#publish-from-file)
+ * [Reading a stream from Red5 pro](#reading-a-stream-from-red5-pro)
+ * [Re-streaming using ffmpeg](#re-streaming-using-ffmpeg)
+   * [Multi Bitrate streaming](#multi-bitrate-streaming)
+   * [Re-Streaming to Youtube](#re-streaming-to-youtube)
+ * [Miscellaneous examples](#miscellaneous-examples)
+ * [Conclusion](#conclusion)
 
 
 ---
@@ -19,14 +18,14 @@
 ## Introduction
 
 
-[Ffmpeg](https://ffmpeg.org/) is an open source audio/video processing software which is capable of  grabbing, publishing, downloading and transcoding media streams in real-time and via post-processing.
+[Ffmpeg](https://ffmpeg.org/) is an open source audio/video processing software which is capable of grabbing, publishing, downloading and transcoding media streams in real-time and via post-processing.
 
 Given its vast range of supported codecs, ffmpeg can be used as a encoder/decoder in conjunction with Red5 pro to work with media streams. [Ffmpeg](https://ffmpeg.org/) also popularly known as the swiss knife of streaming.
 
-Ffmpeg commands are command line based. They are generally executed from your shell/command prompt. Alternately you can also execute these commands from a  programming language api for executing commandline processes.
+FFmpeg commands are command line based. They are generally executed from your shell/command prompt. Alternately you can also execute these commands from a  programming language API for executing command line processes.
 
 
-__The basic format of a ffmpeg command :__
+__The basic format of a ffmpeg command:__
 
 ```
 ffmpeg [input-flags] -i [input-source] [output-flags] [output-source]
@@ -37,12 +36,12 @@ ffmpeg [input-flags] -i [input-source] [output-flags] [output-source]
 
 
 
-* Ffmpeg for windows is available from [ffmpeg.zeranoe.com]( https://ffmpeg.zeranoe.com/builds/)
+* FFmpeg for windows is available from [ffmpeg.zeranoe.com]( https://ffmpeg.zeranoe.com/builds/)
 
-* Ffmpeg for linux should be compiled and built from source (to include all the latest codecs & libraries)) based on your operating system favour. It is recommened that you use either [Ubuntu](https://trac.ffmpeg.org/wiki/CompilationGuide/Ubuntu) or [CentOs](https://trac.ffmpeg.org/wiki/CompilationGuide/Centos) operating system for running Red5 pro friendly ffmpeg build. 
+* Ffmpeg for linux should be compiled and built from source (to include all the latest codecs & libraries)) based on your operating system favour. It is recommended that you use either [Ubuntu](https://trac.ffmpeg.org/wiki/CompilationGuide/Ubuntu) or [CentOs](https://trac.ffmpeg.org/wiki/CompilationGuide/Centos) operating system for running Red5 pro friendly FFmpeg build. 
 
 
-Once you have acquired the ffmpeg software, you can run the following test command at your shell prompt to see what codecs your ffmpeg build supports:
+Once you have acquired the FFmpeg software, you can run the following test command at your shell prompt to see what codecs your FFmpeg build supports:
 
 __Command__
 
@@ -79,7 +78,7 @@ __References:__
 ## Understanding Red5 pro resources
 ---
 
-Red5 pro resources are defined in the context of `scopes`. Scopes are virtual provisions (analogous to hard drive partitions) within which Red5 resources such as connections, streams etc reside. When you `connect` to Red5 pro, you basically connect to an application running on the red5 pro instance to consume a stream service (publish/subscribe).
+Red5 pro resources are defined in the context of `scopes`. Scopes are virtual provisions (analogous to hard drive partitions) within which Red5 resources such as connections, streams etc reside. When you `connect` to Red5 pro, you basically connect to an application running on the red5 pro instance to publish/subscribe.
 
 
 ### The basic format of a Red5 pro connection url
@@ -89,13 +88,13 @@ protocol://server-host:port/application-name
 
 ```
 
-* protocol : The Red5 pro supported protocol using which you wish connect to the server for consuming services. Red5 pro supports rtmp, rtsp and hls protocols in the context of ffmpeg streaming.
+* protocol: The Red5 pro supported protocol using which you wish to connect to the server for consuming services. Red5 pro supports RTMP, RTSP and HLS protocols in the context of FFmpeg streaming.
 
-* server-host : The Red5 pro instance host (dns/ip) address.
+* server-host: The Red5 pro instance host (DNS/IP) address.
 
-* port : The port over which the connection is to be established. Ports are based on supported protocols. For example rtmp uses 1935, rtsp uses 8554 etc. For mor eintormation you can checkout [this article on supported Red5 pro ports](https://red5pro.zendesk.com/hc/en-us/articles/216704367quired-Ports). 
+* port: The port over which the connection is to be established. Ports are based on supported protocols. For example, RTMP uses 1935, RTSP uses 8554 etc. For more information, you can check out [this article on supported Red5 pro ports](https://red5pro.zendesk.com/hc/en-us/articles/216704367quired-Ports). 
 
-* application-name : The application is the connection point on the server where the client connects to. The application is a special type of `scope` (top level scope) where in all the resources are created. The most commonly used application in Red5 pro for streaming is the `live` application. The `live` app is distributed with every Red5 pro release.
+* application-name: The application is the connection point on the server where the client connects to. The application is a special type of `scope` (top level scope) where in all the resources are created. The most commonly used application in the Red5 pro server for streaming is the `live` application. The `live` app is distributed with every Red5 pro release.
 
 
 > When attempting to publish or subscribe a stream on Red5 pro, we use the following format.
@@ -106,9 +105,9 @@ protocol://server-host:port/application-name/streamname
 
 ### Viewing a stream
 
-To view a live stream which is running on Red5 pro, you can navigate to the subscribe page : `http://{host}:5080/live/subscribe.jsp?host={host}` and open the link of the listed stream that you wish to view in a new page.
+To view a live stream which is running on Red5 pro, you can navigate to the subscribe page: `http://{host}:5080/live/subscribe.jsp?host={host}` and open the link to the listed stream that you wish to view in a new page.
 
-If your stream is not listed in the subscribe page, then your stream is not being published to Red5 pro.
+If your stream is not listed on the subscribe page, then your stream is not being published to Red5 pro.
 
 
 
@@ -119,7 +118,7 @@ If your stream is not listed in the subscribe page, then your stream is not bein
 ### Publish from devices
 
 
-Ffmpeg allows publishing standard a/v devices to Red5 pro media server. A detailed article is published [on the ffmpeg trac site](https://trac.ffmpeg.org/wiki/Capture/Webcam), describing how to get a list of devices on your OS platform and using one of those devices to publish a stream to Red5 pro.
+FFmpeg allows publishing standard a/v devices to Red5 pro media server. A detailed article is published [on the FFmpeg trac site](https://trac.ffmpeg.org/wiki/Capture/Webcam), describing how to get a list of devices on your OS platform and using one of those devices to publish a stream to Red5 pro.
 
 
 __Sample command to get list of devices (Windows)__
@@ -173,7 +172,7 @@ ffmpeg -f dshow -i video="Logitech HD Webcam C510":audio="Microphone (HD Webcam 
 
 > It is important to note that we are re-encoding the raw data from camera/microphone as h264 + aac before transmitting it to Red5 pro.
 
-> Depending on your os platform you can use a different audio library of aac For example on linux, libfdk-aac is preferred over the internal aac library.
+> Depending on your os platform you can use a different audio library of aac For example on Linux, __libfdk-aac__ is preferred over the internal aac library.
 
 
 
@@ -181,7 +180,7 @@ ffmpeg -f dshow -i video="Logitech HD Webcam C510":audio="Microphone (HD Webcam 
 
 
 
-You can use ffmpeg to publish a media file as a live stream to red5 pro. Taking advantage of the vast range of decoders available in ffmpeg, we can read almost any file format and publish it to Red5 pro as a H264 + AAC stream.
+You can use FFmpeg to publish a media file as a live stream to red5 pro. Taking advantage of the vast range of decoders available in FFmpeg, we can read almost any file format and publish it to Red5 pro as an H264 + AAC stream.
 
 Given below are sample commands to read a mp4 file and publish it to Red5 pro.
 
@@ -222,12 +221,12 @@ ffmpeg  -i /home/rajdeeprath/Downloads/sample.mp4  -vcodec libx264  -vb 500k -vp
 ---
 
 
-There are times when you may want to read a stream from Red5 pro for subscribe/record/restream purpose. 
+There are times when you may want to read a stream from the Red5 pro server for subscribing/recording/re-streaming purpose. 
 
 
 __Reading a RTMP Stream__
 
-Compared to other media server the Red5 pro media server requires a specific amount to time delay for the handshake + resource discovery to be successful. This time delay is provided as librtmp parameter from within the ffmpeg command.
+Compared to other media server the Red5 pro media server requires a specific amount of time delay for the handshake + resource discovery to be successful. This time delay is provided as `librtmp` parameter from within the FFmpeg command.
 
 
 __Sample command to dump a live stream to a mp4 file.__
@@ -239,7 +238,7 @@ ffmpeg  -i "rtmp://127.0.0.1:1935/live/rtmpstream live=1 timeout=2" -acodec copy
 ```
 
 
-> From ffmpeg guide : The FFmpeg's "" flag means to "Read input at native frame rate. Mainly used to simulate a grab device." i.e. if you wanted to stream a video file, then you would want to use this, otherwise it might stream it too fast (it attempts to stream at line speed by default).
+> From ffmpeg guide : The FFmpeg's "" flag means to "Read input at native frame rate. Mainly used to simulate a grab device." i.e. if you wanted to stream a video file, then you would want to use this, otherwise, it might stream it too fast (it attempts to stream at line speed by default).
 
 __Sample Output (Windows)__
 
@@ -270,15 +269,15 @@ Input #0, flv, from 'rtmp://127.0.0.1:1935/live/rtmpstream live=1 timeout=2':
     Stream #0:0: Video: h264 (Constrained Baseline), yuv420p(progressive), 640x480, 30.30 fps, 62.50 tbr, 1k tbn, 60 tbc
     Stream #0:1: Audio: aac (LC), 48000 Hz, mono, fltp
 
-> It is important to note the `librtmp` parameters `live=1` and `timeout=2`. These are params used by the `librtmp` module to access rtmp stream from Red5 pro. without the `live` param ffmpeg attempts to access a VOD(video on demand) file by the same name as the live stream.
+> It is important to note the `librtmp` parameters `live=1` and `timeout=2`. These are params used by the `librtmp` module to access the rtmp stream from the Red5 pro server. without the `live` param FFmpeg attempts to access a VOD(video on demand) file by the same name as the live stream.
 ```
 
-> Note: it is important to note that if you are unsure  about the original codecs of the stream then it is always best to re-encode it to make it compatible with the format you are going to save it into.
+> Note: it is important to note that if you are unsure about the original codecs of the stream then it is always best to re-encode it to make it compatible with the format you are going to save it into.
 
 
-__Reading a RTSP Stream__
+__Reading an RTSP Stream__
 
-Reading a stream using ffmpeg over RTSP is little different from the RTMP example . Here we don't use the `librtmp` module. Instead ffmpeg makes use of its own internal RTSP reader.
+Reading a stream using FFmpeg over RTSP is little different from the RTMP example. Here we don't use the `librtmp` module. Instead, FFmpeg makes use of its own internal RTSP reader.
 
 
 
@@ -318,16 +317,15 @@ frame=   31 fps= 21 q=-1.0 size=     111kB time=00:00:01.53 bitrate= 590.5kbits/
 ```
 
 
-__When reading stream over RTSP you may see this in the ffmpeg output :
-`[rtsp @ 0000000000026c80] method SETUP failed: 461 Unsupported transport`. But the processing will resume nevertheless after a 1 second pause.__
+__When reading stream over RTSP you may see this in the FFmpeg output :
+`[rtsp @ 0000000000026c80] method SETUP failed: 461 Unsupported transport`. But the processing will resume nevertheless after a 1-second pause.__
 
 
-> NOTE: Throughout the examples in this document, we will be reading a Red5 pro stream over RTMP to demonstrate various commands. You can  use RTSP protocol as well if you wish to as explained earlier.
+> NOTE: Throughout the examples in this document, we will be reading a Red5 pro stream over RTMP to demonstrate various commands. You can use RTSP protocol as well if you wish to as explained earlier.
 
 
 
-
-__Sample command to re-encode & dump a RTMP live stream to a mp4 file__
+__Sample command to re-encode & dump an RTMP live stream to a mp4 file__
 
 
 __Windows__
@@ -343,7 +341,7 @@ ffmpeg  -i "rtmp://127.0.0.1:1935/live/rtmpstream live=1 timeout=2" -vcodec libx
 ```
 
 
-__Sample command to re-encode & dump a RTSP live stream to a mp4 file__
+__Sample command to re-encode & dump an RTSP live stream to a mp4 file__
 
 
 __Windows__
@@ -360,11 +358,11 @@ ffmpeg  -i rtsp://127.0.0.1:8445/live/rtspstream -vcodec libx264  -vb 500k -vpro
 
 
 
-### Re-streaming using ffmpeg
+### Re-streaming using FFmpeg
 ---
 
 
-Re streaming means re-transmitting stream packets. In a typical streaming environment you can chose to re stream to the same media server with a different stream name and stream parameters or re stream to a completely different media server instance / type.  
+Re streaming means re-transmitting stream packets. In a typical streaming environment, you can choose to re stream to the same media server with a different stream name and stream parameters or re stream to a completely different media server instance/type.  
 
 
 
@@ -380,7 +378,7 @@ ffmpeg  -i "rtmp://127.0.0.1:1935/live/rtmpstream live=1 timeout=2" -vcodec libx
 
 #### Multi Bitrate streaming
 
-Ffmpeg allows multiple outputs in a single command. This enables us to create different outputs with different encode settings. Let us take a look at an example of  multi-bitrate encoding using ffmpeg.
+FFmpeg allows multiple outputs in a single command. This enables us to create different outputs with different encoding settings. Let us take a look at an example of multi-bitrate encoding using FFmpeg.
 
 
 __Sample command to generate multi-bitrate streams from a live stream & publish it back to Red5 pro (Windows / Linux Ubuntu)__
@@ -403,7 +401,7 @@ ffmpeg  -i "rtmp://127.0.0.1:1935/live/rtmpstream live=1 timeout=2" -vcodec libx
 #### Re-Streaming to Youtube
 
 
-You can also re-stream a red5 pro stream to a different destination other than a red5 pro server. For example you can use ffmpeg to re-stream a red5 pro stream to youtube.
+You can also re-stream a red5 pro stream to a different destination other than a red5 pro server. For example, you can use FFmpeg to re-stream a red5 pro stream to youtube.
 
 > Note: You need to have a valid youtube account and depending on whether you are using the 'stream now' feature or 'event' based streaming you should have set up your channel options correctly.
 
@@ -435,12 +433,12 @@ ffmpeg  -i "rtmp://127.0.0.1:1935/live/rtmpstream live=1 timeout=2" -vcodec libx
 ```
 
 
-### Red5 pro - FFmpeg misc examples
+### Miscellaneous examples
 ---
 
 #### Embedding logo on live stream
 
-Ffmpeg also provides complex a/v filters which allows us to manipulate audio and video in a rather complex manner. We can use this to embed a png image as a brand logo on the live stream. Here we re-encode the stream to have the logo in each video frame and then package it along with the audio stream before publishing it to Red5 pro.
+FFmpeg also provides complex a/v filters which allow us to manipulate audio and video in a rather complex manner. We can use this to embed a png image as a brand logo on the live stream. Here we re-encode the stream to have the logo in each video frame and then package it along with the audio stream before publishing it to Red5 pro.
 
 __Sample command to add logo to a live stream to a Red5 pro live stream and re-transmit it as a new stream__
 
@@ -481,26 +479,26 @@ ffmpeg  -i "rtmp://127.0.0.1:1935/live/rtmpstream live=1 timeout=2" -acodec copy
 ### Optimizing
 ---
 
-You can further optimize ffmpeg commands to improving latency, processing speed, video quality, audio quality etc:. Here a few short-hand tips & recommendations on optimizations.
+You can further optimize FFmpeg commands to improving latency, processing speed, video quality, audio quality etc:. Here a few short-hand tips & recommendations on optimizations.
 
-1. Ffmpeg provides a flag `-tune zerolatency` to reduce latency on the video processing. Although not a magic wand, you can always try it on your own to see if it makes a difference.
+1. FFmpeg provides a flag `-tune zerolatency` to reduce latency on the video processing. Although not a magic wand, you can always try it on your own to see if it makes a difference.
 
 Reference: [https://trac.ffmpeg.org/wiki/StreamingGuide](https://trac.ffmpeg.org/wiki/StreamingGuide)
 
-2. Ffmpeg provides presets to determine frame processing speed. Sometimes a higher speed may skip frame details when reading & processing.On the other hand slow processing may add to overall latency. Based on your use case and stream content you can select an optimal `preset` in your ffmpeg command.
+2. FFmpeg provides presets to determine frame processing speed. Sometimes a higher speed may skip frame details when reading & processing.On the other hand, slow processing may add to overall latency. Based on your use case and stream content you can select an optimal `preset` in your FFmpeg command.
 
 
-3. New version of ffmpeg include multithreading support which can take advantage of a multicore processor more efficiently. You can read more about it in the [official page](https://trac.ffmpeg.org/wiki/StreamingGuide#CPUusageFilesize).
+3. The Newer versions of FFmpeg include multithreading support which can take advantage of a multi-core processor more efficiently. You can read more about it in the [official page](https://trac.ffmpeg.org/wiki/StreamingGuide#CPUusageFilesize).
 
 
-4. When re-encoding take special care to match your video framerate & audio samplerate properly otherwise you may run into a/v sync issues.
+4. When re-encoding take special care to match your video frame rate & audio sample rate properly otherwise you may run into a/v sync issues.
 
 
 ### Conclusion
 ---
 
-Ffmpeg is a great open source tool to read/write/manipulate live & recorded streams, and as it may seem it checks most of the boxes. However you will notice that there are some latency issues (which can be adjusted with more ffmpeg flags but not perfected) when using ffmpeg with Red5 pro and also you are have to to deal with security on your own. For a standard workflow it is recommended that you use the [Red5 pro HTML5 SDK](https://www.red5pro.com/docs/streaming/web.html) (for WebRTC) and the Red5 pro mobile sdks for [Android](https://www.red5pro.com/docs/streaming/android.html)/[IOS](https://www.red5pro.com/docs/streaming/ios.html) streaming for best results.
+FFmpeg is a great open source tool to read/write/manipulate live & recorded streams, and as it may seem it checks most of the boxes. However, you will notice that there are some latency issues (which can be adjusted with more FFmpeg flags but not perfected) when using FFmpeg with Red5 pro and also you have to deal with security on your own. For a standard workflow, it is recommended that you use the [Red5 pro HTML5 SDK](https://www.red5pro.com/docs/streaming/web.html) (for WebRTC) and the Red5 pro mobile SDKs for [Android](https://www.red5pro.com/docs/streaming/android.html)/[IOS](https://www.red5pro.com/docs/streaming/ios.html) streaming for best results.
 
-Having said that ffmpeg is always a great tool for streaming and i recommend exploring more ffmpeg commands involving a/v filters to test the capabilities of this beast.
+Having said that FFmpeg is always a great tool for streaming and I recommend exploring more FFmpeg commands involving a/v filters to test the capabilities of this beast.
 
 
